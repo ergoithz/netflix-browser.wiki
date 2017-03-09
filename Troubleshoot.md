@@ -15,7 +15,7 @@ Netflix-browser requires pipelight and silverlight.
 
 3. Open netflix-browser, wait for wine dialog to finish, and close netflix-browser.
 
-4. Silverlight should work now on netflix-browser (and any other browser supporting NPAPI <sup>[1](npapi-support)</sup>)
+4. Silverlight should work now on netflix-browser (and any other browser [supporting NPAPI](NPAPI))
 
 ## DRM Errors
 
