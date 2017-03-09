@@ -5,7 +5,7 @@ Browsers are progressively deprecating, or especifically blocking, plugins using
 Some services like Netflix are not standard-friendly (or even linux-friendly) at all, so a growing number of browsers have crippled Netflix features (like restricting resolution to 720p) or are just incompatible.
 
 
-| | **Firefox** | **Firefox ESR** | **Chrome** | **Opera** | **Webkit (midori, epiphany, netflix-browser)** |
+| | **Firefox** | **Firefox ESR** | **Chrome** | **Opera** | **Webkit<br>(midori, epiphany, netflix-browser)** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **Blocking<br>version** | 52<sup>1</sup><br>Feb 2017 | 52.8<sup>2</sup><br>May 2018 | 43<sup>3</sup><br> Apr 2015| 37<br>May 2016 | unknown |
 
