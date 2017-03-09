@@ -7,10 +7,11 @@ Some services like Netflix are not standard-friendly (or even linux-friendly) at
 
 | | **Firefox** | **Firefox ESR** | **Chrome** | **Opera** | **Webkit (midori, epiphany, netflix-browser)** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **Blocking<br>version** | 52<sup>1</sup><br>Feb 2017 | 52.8<br>May 2018 | 43<sup>2</sup><br> Apr 2015| 37<br>May 2016 | unknown |
+| **Blocking<br>version** | 52<sup>1</sup><br>Feb 2017 | 52.8<sup>2</sup><br>May 2018 | 43<sup>3</sup><br> Apr 2015| 37<br>May 2016 | unknown |
 
 1. Firefox still supports Flash NPAPI plugin.
-2. NPAPI could be enabled on **about:flags** until 45 (September 2015).
+2. By roadmap as 2017.03.09.
+3. NPAPI could be enabled on **about:flags** until 45 (September 2015).
 
 More info:
 * https://www.mozilla.org/en-US/firefox/52.0/releasenotes/#note-786886
