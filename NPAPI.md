@@ -2,7 +2,7 @@ Netscape Plugin Application Programming Interface (NPAPI) is legacy API for web-
 
 Browsers are progressively deprecating, or especifically blocking, plugins using NPAPI in order to force web ecosystem to use HTML5-native approaches.
 
-Some services like Netflix are not standard-friendly (or even linux-friendly) at all, so a growing number of browsers have crippled Netflix features (like restricted resolutions) or are just incompatible.
+Some services like Netflix are not standard-friendly (or even linux-friendly) at all, so a growing number of browsers have crippled Netflix features (like restricting resolution to 720p) or are just incompatible.
 
 
 | | **Firefox** | **Firefox ESR** | **Chrome** | **Opera** | **Webkit (midori, epiphany, netflix-browser)** |
